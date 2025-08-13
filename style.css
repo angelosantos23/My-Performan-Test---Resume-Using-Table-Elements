@@ -1,0 +1,36 @@
+ p{
+        text-align: center;
+    }
+ body{
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    background-color: white;    
+}
+table{
+    width: 60%;
+    border-collapse: collapse;
+}
+th{
+    background-color:paleturquoise;
+}
+td{
+    background-color:whitesmoke;
+}
+h1{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+img{
+    float: center;
+    border-radius: 50%;
+}
+#pa{
+    background-color: grey;
+}
+
+
+
+
+
